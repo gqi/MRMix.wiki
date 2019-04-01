@@ -10,6 +10,6 @@ Code for preprocessing of summary level data is provided [here](https://github.c
 
 Code for Mendelian randomziation analysis using `MRMix` and `MendelianRandomization` package is provided [here](https://github.com/gqi/MRMix/blob/master/data_analysis/MR_realdata_analysis.R).
 
-In our paper we used [our own code](https://github.com/gqi/MRMix/blob/master/data_analysis/ld_clump_MRsim.R) for LD clumping with `r2<=0.1`. [PLINK](https://www.cog-genomics.org/plink2) can also be used for LD clmping. 
+In our paper we used [our own code](https://github.com/gqi/MRMix/blob/master/data_analysis/ld_clump_MRsim.R) for LD clumping with `r2<=0.1`. [PLINK](https://www.cog-genomics.org/plink2) can also be used for LD clumping. 
 
-Note that the body mass index (BMI) summary statistics were updated on 6/25/2018. Our results that involves BMI are based on an earlier version of the data and may not be exactly reproduced. 
+Note that the body mass index (BMI) summary statistics were updated on 6/25/2018. Our results involving BMI are based on an earlier version of the data and may not be exactly reproduced. 
