@@ -8,7 +8,7 @@ To reproduce the results in our paper (Qi and Chatterjee, Nat Comms 2018), pleas
 
 Code for preprocessing of summary level data is provided [here](https://github.com/gqi/MRMix/blob/master/data_analysis/preprocess_summary_stats.R). 
 
-Code for Mendelian randomization analysis using `MRMix` and `MendelianRandomization` package is provided [here](https://github.com/gqi/MRMix/blob/master/data_analysis/MR_realdata_analysis.R).
+Code for Mendelian randomization analysis using `MRMix` and `MendelianRandomization` is provided [here](https://github.com/gqi/MRMix/blob/master/data_analysis/MR_realdata_analysis.R).
 
 To conduct all analysis seamlessly in R, we used [our own code](https://github.com/gqi/MRMix/blob/master/data_analysis/ld_clump_MRsim.R) for LD clumping with `r2<=0.1`. For your own analysis, we recommend using standard softwares like [PLINK](https://www.cog-genomics.org/plink2) for LD clumping and [LDSC](https://github.com/bulik/ldsc) for LD score regression in order to avoid confusion.
 
